@@ -15,3 +15,5 @@ date,arm,direction,reason,symbol,strike,contracts,entry_price,cost,half_exit_pri
 2026-11-26,coin,,,,,,,,,,,,market closed: no session on 2026-11-26 (Thursday)
 2026-11-30,claude,call,"SPY IEX bars from data.alpaca.markets: gap up from 728.86 Fri close to 731.75 open, holding ~732.4 at 9:45; momentum call",XSP261130C00747000,747,10,0.08,80.00,,,0.00,-80.00,"entry run 09:45 ET; half-exit 5 @ 0.40 placed; close sell 10 @ 0.01 new after 60s, filled 0/10, left working; WARNING 10 contracts still open after close"
 2026-11-30,coin,call,coin flip,XSP261130C00747000,747,10,0.08,80.00,,,0.00,-80.00,"entry run 09:45 ET; half-exit 5 @ 0.40 placed; close sell 10 @ 0.01 new after 60s, filled 0/10, left working; WARNING 10 contracts still open after close"
+2026-12-01,claude,call,"SPY IEX daily bars from data.alpaca.markets: prior close 732.13, today open 735.55, latest trade 736.40 (+0.6%) near day high after 3 up days; following momentum",XSP261201C00747000,747,12,0.06,72.00,,,,,entry run 09:46 ET; half-exit 6 @ 0.30 placed
+2026-12-01,coin,put,coin flip,XSP261201P00724000,724,10,0.08,80.00,,,,,entry run 09:46 ET; half-exit 5 @ 0.40 placed
