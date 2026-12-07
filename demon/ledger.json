@@ -11,10 +11,10 @@
  },
  "sleeves": {
   "A": {
-   "cash": "158.217516",
+   "cash": "95.892675",
    "shares": {
-    "YINN": "844.795550",
-    "SGOV": "164.647901"
+    "YINN": "864.098732",
+    "SGOV": "158.827779"
    }
   },
   "B": {
@@ -24,10 +24,10 @@
    }
   },
   "C": {
-   "cash": "148.297750",
+   "cash": "87.436297",
    "shares": {
-    "SOXL": "410.580135",
-    "SGOV": "164.647852"
+    "SOXL": "459.286915",
+    "SGOV": "158.827731"
    }
   },
   "D": {
@@ -37,13 +37,13 @@
    }
   },
   "E": {
-   "cash": "105.854734",
+   "cash": "43.501027",
    "shares": {
-    "YINN": "211.198824",
-    "LABU": "17.171276",
-    "NAIL": "117.279573",
+    "YINN": "216.024618",
+    "LABU": "15.967925",
+    "NAIL": "123.314716",
     "TMF": "140.156623",
-    "SGOV": "164.647852"
+    "SGOV": "158.827731"
    }
   },
   "F": {
@@ -60,7 +60,9 @@
   "2026-11-30"
  ],
  "processed_activities": [],
- "processed_corporate_actions": [],
+ "processed_corporate_actions": [
+  "ff89a3c6-007f-4415-8193-764f33f3d4d1"
+ ],
  "pending": null,
  "events": [
   {
@@ -72,6 +74,36 @@
    "ts": "2026-11-30T14:52:11-05:00",
    "type": "seed_virtual",
    "detail": "B YINN 1697.216904 @ 19.64, D SOXL 824.373567 @ 40.434739, F YINN 424.304099 @ 19.64, F LABU 33.985858 @ 245.2, F NAIL 236.071742 @ 35.3, F TMF 281.721856 @ 29.58"
+  },
+  {
+   "ts": "2026-12-07T16:15:45-05:00",
+   "type": "reconcile",
+   "detail": "YINN: ledger 1055.994374 -> broker 1080.12335"
+  },
+  {
+   "ts": "2026-12-07T16:15:45-05:00",
+   "type": "reconcile",
+   "detail": "SOXL: ledger 410.580135 -> broker 459.286915"
+  },
+  {
+   "ts": "2026-12-07T16:15:45-05:00",
+   "type": "reconcile",
+   "detail": "LABU: ledger 17.171276 -> broker 15.967925"
+  },
+  {
+   "ts": "2026-12-07T16:15:45-05:00",
+   "type": "reconcile",
+   "detail": "NAIL: ledger 117.279573 -> broker 123.314716"
+  },
+  {
+   "ts": "2026-12-07T16:15:45-05:00",
+   "type": "reconcile",
+   "detail": "SGOV: ledger 493.943605 -> broker 476.483241"
+  },
+  {
+   "ts": "2026-12-07T16:15:45-05:00",
+   "type": "reconcile",
+   "detail": "cash: ledger $412.37 -> broker $226.83 (diff -185.5400 spread by sleeve value)"
   }
  ],
  "last_run": {
