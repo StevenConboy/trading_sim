@@ -14,3 +14,6 @@ timestamp,sleeve,symbol,side,quantity,fill_price,reason
 2026-11-30T14:52:11-05:00,F,LABU,buy,33.985858,245.2,virtual buy-and-hold at E's first fill price
 2026-11-30T14:52:11-05:00,F,NAIL,buy,236.071742,35.3,virtual buy-and-hold at E's first fill price
 2026-11-30T14:52:11-05:00,F,TMF,buy,281.721856,29.58,virtual buy-and-hold at E's first fill price
+2026-12-14T10:09:38-05:00,E,TMF,sell,8.470211,30.04,weekly rebalance; net order demon-20261214-p1-TMF-sell
+2026-12-14T10:09:42-05:00,E,NAIL,buy,10.128023,29.315063,weekly rebalance; net order demon-20261214-p2-NAIL-buy
+2026-12-14T10:09:45-05:00,C,SGOV,buy,0.865006,100.558,weekly rebalance; net order demon-20261214-p2-SGOV-buy
