@@ -11,7 +11,7 @@
  },
  "sleeves": {
   "A": {
-   "cash": "95.879616",
+   "cash": "95.872796",
    "shares": {
     "YINN": "864.098732",
     "SGOV": "158.827779"
@@ -24,7 +24,7 @@
    }
   },
   "C": {
-   "cash": "0.440644",
+   "cash": "0.434133",
    "shares": {
     "SOXL": "459.286915",
     "SGOV": "159.692737"
@@ -37,7 +37,7 @@
    }
   },
   "E": {
-   "cash": "1.029740",
+   "cash": "1.023071",
    "shares": {
     "YINN": "216.024618",
     "LABU": "15.967925",
@@ -115,6 +115,11 @@
    "ts": "2026-12-14T10:09:45-05:00",
    "type": "reconcile",
    "detail": "cash: ledger $97.34 -> broker $97.35 (diff +0.0118 spread by sleeve value)"
+  },
+  {
+   "ts": "2026-12-15T16:15:33-05:00",
+   "type": "reconcile",
+   "detail": "cash: ledger $97.35 -> broker $97.33 (diff -0.0200 spread by sleeve value)"
   }
  ],
  "last_run": {
