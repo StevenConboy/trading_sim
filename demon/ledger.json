@@ -11,7 +11,7 @@
  },
  "sleeves": {
   "A": {
-   "cash": "95.872796",
+   "cash": "95.870983",
    "shares": {
     "YINN": "864.098732",
     "SGOV": "158.827779"
@@ -24,10 +24,10 @@
    }
   },
   "C": {
-   "cash": "0.434133",
+   "cash": "8.714214",
    "shares": {
-    "SOXL": "459.286915",
-    "SGOV": "159.692737"
+    "SOXL": "422.051179",
+    "SGOV": "175.072481"
    }
   },
   "D": {
@@ -37,13 +37,13 @@
    }
   },
   "E": {
-   "cash": "1.023071",
+   "cash": "918.784803",
    "shares": {
-    "YINN": "216.024618",
+    "YINN": "203.055845",
     "LABU": "15.967925",
     "NAIL": "133.442739",
     "TMF": "131.686412",
-    "SGOV": "158.827731"
+    "SGOV": "152.105815"
    }
   },
   "F": {
@@ -58,7 +58,8 @@
  },
  "rebalances": [
   "2026-11-30",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-21"
  ],
  "processed_activities": [],
  "processed_corporate_actions": [
@@ -123,35 +124,35 @@
   }
  ],
  "last_run": {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "orders": [
    {
-    "coid": "demon-20261214-p1-TMF-sell",
-    "symbol": "TMF",
+    "coid": "demon-20261221-p1-YINN-sell",
+    "symbol": "YINN",
     "side": "sell",
-    "qty": "8.470211",
-    "filled_qty": "8.470211",
-    "fill_price": "30.04",
+    "qty": "12.968773",
+    "filled_qty": "12.968773",
+    "fill_price": "18.78",
     "internal": false,
     "order_status": "filled"
    },
    {
-    "coid": "demon-20261214-p2-NAIL-buy",
-    "symbol": "NAIL",
-    "side": "buy",
-    "qty": "10.128023",
-    "filled_qty": "10.128023",
-    "fill_price": "29.315063",
+    "coid": "demon-20261221-p1-SOXL-sell",
+    "symbol": "SOXL",
+    "side": "sell",
+    "qty": "37.235736",
+    "filled_qty": "37.235736",
+    "fill_price": "41.65",
     "internal": false,
     "order_status": "filled"
    },
    {
-    "coid": "demon-20261214-p2-SGOV-buy",
+    "coid": "demon-20261221-p2-SGOV-buy",
     "symbol": "SGOV",
     "side": "buy",
-    "qty": "0.865006",
-    "filled_qty": "0.865006",
-    "fill_price": "100.558",
+    "qty": "8.657828",
+    "filled_qty": "8.657828",
+    "fill_price": "100.3",
     "internal": false,
     "order_status": "filled"
    }
