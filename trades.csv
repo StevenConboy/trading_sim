@@ -51,3 +51,5 @@ date,arm,direction,reason,symbol,strike,contracts,entry_price,cost,half_exit_pri
 2026-12-23,coin,call,coin flip,XSP261223C00743000,743,10,0.05,50.00,,,0.00,-50.00,"entry run 09:47 ET; half-exit 5 @ 0.25 placed; close sell 10 @ 0.01 new after 60s, filled 0/10, left working; WARNING 10 contracts still open after close"
 2026-12-24,claude,,,,,,,,,,,,early close at 13:00 ET on 2026-12-24: rules say do nothing
 2026-12-24,coin,,,,,,,,,,,,early close at 13:00 ET on 2026-12-24: rules say do nothing
+2026-12-25,claude,,,,,,,,,,,,market closed: no session on 2026-12-25 (Friday)
+2026-12-25,coin,,,,,,,,,,,,market closed: no session on 2026-12-25 (Friday)
