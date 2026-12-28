@@ -53,3 +53,5 @@ date,arm,direction,reason,symbol,strike,contracts,entry_price,cost,half_exit_pri
 2026-12-24,coin,,,,,,,,,,,,early close at 13:00 ET on 2026-12-24: rules say do nothing
 2026-12-25,claude,,,,,,,,,,,,market closed: no session on 2026-12-25 (Friday)
 2026-12-25,coin,,,,,,,,,,,,market closed: no session on 2026-12-25 (Friday)
+2026-12-28,claude,put,"SPY IEX 5-min bars from data.alpaca.markets: opened 736.57 vs 740.08 prior close (gap down), fell to 734.79 and traded 735.46 at 9:47 ET, below the open; following the downward momentum",XSP261228P00725000,725,10,0.04,40.00,,,,,entry run 09:47 ET; half-exit 5 @ 0.20 placed
+2026-12-28,coin,put,coin flip,XSP261228P00725000,725,10,0.04,40.00,,,,,entry run 09:47 ET; half-exit 5 @ 0.20 placed
