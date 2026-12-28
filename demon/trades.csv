@@ -21,3 +21,7 @@ timestamp,sleeve,symbol,side,quantity,fill_price,reason
 2026-12-21T10:09:50-05:00,C,SOXL,sell,37.235736,41.65,weekly rebalance; net order demon-20261221-p1-SOXL-sell
 2026-12-21T10:09:55-05:00,C,SGOV,buy,15.379744,100.3,weekly rebalance; net order demon-20261221-p2-SGOV-buy
 2026-12-21T10:09:55-05:00,E,SGOV,sell,6.721916,100.3,weekly rebalance; net order demon-20261221-p2-SGOV-buy
+2026-12-28T10:09:45-05:00,A,YINN,sell,17.402472,19.34,weekly rebalance; net order demon-20261228-p1-YINN-sell
+2026-12-28T10:09:47-05:00,C,SGOV,sell,7.867325,100.37,weekly rebalance; net order demon-20261228-p1-SGOV-sell
+2026-12-28T10:09:50-05:00,C,SOXL,buy,20.948533,37.902889,weekly rebalance; net order demon-20261228-p2-SOXL-buy
+2026-12-28T10:09:54-05:00,E,NAIL,buy,30.378359,23.37,weekly rebalance; net order demon-20261228-p2-NAIL-buy
